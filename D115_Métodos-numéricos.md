@@ -1,0 +1,1 @@
+Este conocimiento se requiere para conocer los algoritmos con los cuales se programarán los microcontroladores para ejecutar la ecuación de onda y los otros componentes que se requieren para construir los dinagramas de las bombas de subsuelo.
