@@ -1,0 +1,1 @@
+Este es el desarrollo de las páginas web donde se muestran los resultados de los diagnósticos en línea basados en dinagramas, a los diferentes usuarios.
