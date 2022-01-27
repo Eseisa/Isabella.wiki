@@ -1,0 +1,1 @@
+Se estudiarán, se dominarán y se documentarán los conocimientos teóricos requeridos para entender la creación de los dinagramas y la posibilidad de diagnosticar las fallas que se presentan en un pozo petrolero con levantamiento artificial, que utiliza bombeo mecánico (sucker rod pumping). 
