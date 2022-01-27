@@ -1,0 +1,1 @@
+Estudio y análisis de la ecuación de onda. Esto permite reflejar en la superficie, en la cabeza de la unidad de bombeo mecánico, el comportamiento de los esfuerzos en la cabeza de la bomba de subsuelo.
