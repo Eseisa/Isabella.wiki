@@ -1,11 +1,18 @@
 Se describen los fundamentos de los dinagramas basados principalmente en los artículos y patentes de Gibbs.
 
-### 1. Diagnóstico por computador de condiciones de subsuelo, por S.G. Gibbs y A.B. Neely. 1965. SPE1165. 8 páginas.
+## 1. Diagnóstico por computador de condiciones de subsuelo, por S.G. Gibbs y A.B. Neely. 1965. SPE1165. 8 páginas.
 
 Describe un método computarizado para determinar las cartas de dinamómetros de las bombas de subsuelo, con base en los datos de la barra lisa en la superficie.
 
-El dinamómetro es un instrumento que registra una curva de la carga en la barra lisa contra su desplazamiento. La forma de esta curva es afectada por las condiciones de operación del subsuelo. 
+El dinamómetro es un instrumento que registra una curva de la carga en la barra lisa contra su desplazamiento. La forma de esta curva es afectada por las condiciones de operación del subsuelo.
 
-### La patente de Gibbs
+La técnica analítica que se describe en este documento está basada en un modelo matemático del sistema de bombeo. El resultado que esta técnica ofrece es un método racional y cuantitativo para calcular las condiciones del subsuelo, que es independiente de las habilidades y la experiencia del analista.  
+
+### 1.1. Desarrollo de las ecuaciones.
+El método analítico detrás de la teoría subyacente no es particularmente simple, pero la idea básica detrás de ella si lo es. Es útil pensar de la sarta de varillas de bombeo, como si esta fuese un línea de transmisión. En el extremo inferior está el transmisor, que este caso es la bomba de subsuelo y en el extremo superior está el receptor, que en este caso es el instrumento instalado en la barra lisa ubicada en la superficie.
+
+La información de las condiciones de subsuelo es transmitida a lo largo de la sarta de varillas de bombeo en la forma de ondas de esfuerzos o tensión.  
+
+## La patente de Gibbs
 
 ***
