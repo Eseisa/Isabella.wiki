@@ -1,0 +1,1 @@
+Se estudian los temas que se deben tener en cuenta en la selección de una unidad de bombeo mecánico para un pozo petrolero, con base principalmente en el libro de Takacs y la recomendación API L11.
