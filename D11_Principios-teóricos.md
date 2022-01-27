@@ -2,7 +2,7 @@ Se estudiarán, se dominarán y se documentarán los conocimientos teóricos req
 
 Los componentes de este conocimiento, que se manejarán como actividades o subproyectos son los siguientes:
 
-* D111
+* [[ D111_Fundamentos de dinagramas | D111_fundamentos de dinagramas ]].
 * D112
 
  
