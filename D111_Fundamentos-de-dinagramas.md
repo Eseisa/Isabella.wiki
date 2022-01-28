@@ -11,7 +11,14 @@ La técnica analítica que se describe en este documento está basada en un mode
 ### 1.1. Desarrollo de las ecuaciones.
 El método analítico detrás de la teoría subyacente no es particularmente simple, pero la idea básica detrás de ella si lo es. Es útil pensar de la sarta de varillas de bombeo, como si esta fuese un línea de transmisión. En el extremo inferior está el transmisor, que este caso es la bomba de subsuelo y en el extremo superior está el receptor, que en este caso es el instrumento instalado en la barra lisa ubicada en la superficie.
 
-La información de las condiciones de subsuelo es transmitida a lo largo de la sarta de varillas de bombeo en la forma de ondas de esfuerzos o tensión.  
+La información de las condiciones de subsuelo es transmitida a lo largo de la sarta de varillas de bombeo en la forma de ondas de esfuerzos o tensión. Estas ondas viajan a la velocidad acústica del material de la varilla, que es acerca de 16.000 pies/segundo en el acero. En su papel de línea de transmisión, la sarta de varillas de producción continuamente transmite información a la superficie, de las condiciones de subsuelo. Pero la información que se recibe en la superficie está codificada. La información que se recibe en la barra lisa debe ser decodificada para que se puedan hacer las deducciones cuantitativas sobre las operaciones de subsuelo.
+
+La técnica de interpretar o decodificar la información recibida en la barra lisa es desarrollada mediante la solución de un problema de valor de frontera basado en la ecuación de onda. Las condiciones de frontera pertinentes son las señales que son recibidas en la barra lisa, digamos, las historias en el tiempo de las cargas y los desplazamientos en la barra lisa.
+
+Para desarrollar las ecuaciones básicas, sea z(x, t) una variable compleja en la ecuación de onda:
+
+d2 z(x, t)/ dt2 = a2 * (d2 z(x, t)/ dx2) - c * (d z(x, t)/ dt) ... (1)
+     
 
 ## La patente de Gibbs
 
