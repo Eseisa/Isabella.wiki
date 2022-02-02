@@ -13,6 +13,7 @@ Los sensores que se considera que se deben adquirir e integrar son:
 
 ### Inclinómetro.
 Hoy 20220202 se recibieron los módulos Witmotion. Se probó el primero, que es WT901BLECL5.0, conectándolo al PC con conexión USB y conectándolo al celular Android con conexión Bluetooth y funcionó perfectamente. Es una maravilla tecnológica.
- 
+
+Se deberá probar la transmisión con USB o Wifi, cargando la batería de litio interna con una celda solar.  
 
 --
