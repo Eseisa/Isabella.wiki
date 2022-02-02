@@ -28,4 +28,8 @@ Para el desarrollo con microcontroladores 8051 recientes, cuya producción y com
 ### Microcontroladores STM32
 Para el desarrollo más avanzado se utilizarán las familias de circuitos integrados con arquitectura ARM, especialmente la familia CORTEX M3. Esta familia es fabricada por las empresas ST y Silicon Labs.
 
+### Iniciativas de IOT
+Hay varias empresas que están desarrollando iniciativas de IOT. Una de ellas es Silicon Labs y otra es STM. Vale la pena estar pendientes de los desarrollos de ambas, porque estos incluyen código con Inteligencia Artificial (AI). 
+
+
 -- 
