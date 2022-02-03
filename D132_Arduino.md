@@ -12,9 +12,24 @@ Un sencillo ejemplo inicial de esta programación es:
 
 `void setup() {`
   
-`  pinMode(LED_BUILTIN, OUTPUT);`
+`pinMode(LED_BUILTIN, OUTPUT);`
 
 `}`
+
+`// La función loop() hace que el programa corra eternamente.`
+
+`void loop() {`
+
+`digitalWrite(LED_BUILTIN, HIGH); // Enciende el led.`
+
+`delay(1000); // Incluye un retardo de 1 segundo.`
+
+`digitalWrite(LED_BUILTIN, LOW); // Apaga el led.`
+
+`delay(1000); // Incluye otro retardo de 1 segundo.`
+
+`}`
+
 
 
 
