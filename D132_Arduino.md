@@ -11,7 +11,9 @@ Un sencillo ejemplo inicial de esta programación es:
 `// Inicializa el puerto de salida.`
 
 `void setup() {`
-  `pinMode(LED_BUILTIN, OUTPUT);`
+  
+`pinMode(LED_BUILTIN, OUTPUT);`
+
 `}`
 
 
