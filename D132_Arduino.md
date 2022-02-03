@@ -7,12 +7,13 @@ Todos los programas de Arduino siempre deben tener dos funciones: **void setup()
 
 Un sencillo ejemplo inicial de esta programación es:
 
-`
-// Inicializa el puerto de salida.
-void setup() {
-  
-}
-`
+
+`// Inicializa el puerto de salida.`
+
+`void setup() {`
+  `pinMode(LED_BUILTIN, OUTPUT);`
+`}`
+
 
 
 # Hardware de Arduino
