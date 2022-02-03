@@ -12,7 +12,7 @@ Un sencillo ejemplo inicial de esta programación es:
 
 `void setup() {`
   
-`pinMode(LED_BUILTIN, OUTPUT);`
+`  pinMode(LED_BUILTIN, OUTPUT);`
 
 `}`
 
