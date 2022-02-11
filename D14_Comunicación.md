@@ -8,3 +8,5 @@ Hasta la fecha (20220211) me he dado cuenta que casi todas las plataformas IOT f
 2. **Linux, Ubuntu, en Digital Ocean**. Se logró poner en operación un Agente Mosquitto en Digital Ocean y logré comunicarme con el ESP32. Esta tarea del Agente en Digital Ocean, también la podría realizar un computador Rasberry Pi, pero no realicé dicha prueba. Debo desconectar o apagar este droplet para evitar pagar por este servicio que no estaré utilizando por ahora.
 
 3. **Freertos en AWS**. Este es el sistema recomendado por el fabricante del integrado ESP32, Espressif. También se recomienda y se utilizó la plataforma de desarrollo **Platformio** sobre **Visual Studio Code**. Hasta ahora parece que esta es la plataforma más segura, completa y robusta para el desarrollo de aplicaciones en sistemas embebidos de IoT. Sin embargo, me pregunto si Azure IoT puede tener algún desarrollo similar. También podría tenerlo Google IoT. Vamos a averiguarlo.
+
+Ya lo averigüé y encontré que existen los servicios y ofertas similares a los de AWS en **Azure IOT** y en **Google Cloud IOT**. Voy a estudiar inicialmente a **Azure IOT**. Luego debería estudiar a **Google Cloud IOT**.  
