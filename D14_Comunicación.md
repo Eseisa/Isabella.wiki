@@ -21,7 +21,42 @@ Dispositivos {acción} << -- >> Azure IoT de frontera {Decisión} [local] || [re
 
 4.1.2. Las entidades de **Azure IoT de frontera** están conformados por tres componentes:
 
-a. Módulos IoT de frontera.
-b. Programas de corrida (Runtime) de los IoT de frontera.
-c. Una Interfase basada en la nube.
+* 4.1.2.1. Módulos IoT de frontera.
+* 4.1.2.2. Programas de corrida (Runtime) de los IoT de frontera.
+* 4.1.2.3. Una Interfase basada en la nube.
+
+4.1.2.1. Módulos IoT de frontera.
+Estos módulos son programas de ejecución que corren reglas o lógicas del negocio. Son implementados como contenedores compatibles con Docker. Los módulos Azure IoT de frontera contienen servicios de Azure o código hecho a la medida del cliente y son la unidad más pequeña manejada por Azure IoT.
+
+Hay cuatro elementos en un **Módulo IoT de frontera**:
+* Imagen de módulo.
+* Instancia de módulo.
+* Identidad del módulo.
+* Gemelo (twin) del módulo.
+
+Una **Imagen de módulo** contiene aplicaciones que utilizan la administración, las comunicaciones y las características de seguridad de los programas de corrida (Runtime) del Azure IoT de frontera.
+Las Imágenes de módulo existen en la nube y pueden ser utilizadas en diferentes soluciones, en diferentes localizaciones. Cada vez que una Imagen de módulo se despliega en un dispositivo, se crea una nueva instancia de ese módulo después que el programa de corrida del IoT de frontera es iniciado.
+
+Cada módulo debe tener su propia **identidad** después que se inicia.
+A cada instancia de módulo le corresponde un gemelo de módulo, con la misma identidad. El gemelo de módulo se usa para configurar la instancia de módulo. Los gemelos de módulo son documentos JSON que almacenan la información del módulo y sus propiedades de configuración.
+
+4.1.2.2. Programas de corrida (Runtime) de los Azure IoT de frontera.
+Estos programas localizados en los Azure IoT de frontera o computadores de frontera, tales como un Raspberry Pi es responsable de varias funciones:
+
+* **Instalación**. Es el responsable de la instalación y actualización de la carga de trabajo de en el dispositivo de frontera.
+* **Seguridad**. Es responsable de mantener los estándares de seguridad de Azure IoT de frontera en los dispositivos de frontera.
+* **Operación**. Asegura que los módulos de IoT de frontera estén siempre corriendo.
+* **Monitoreo**. Reporta a la nube, mediante monitoreo remoto, la salud de los módulos.
+* **Comunicaciones**. Maneja las comunicaciones: a. Entre los módulos que están en el dispositivo de frontera. b. Entre el dispositivo de frontera y la nube. c. Entre los dispositivos aguas abajo, tales como sensores y el dispositivo de frontera.
+
+4.1.2.3. Una Interfase basada en la nube.
+Permite a los usuarios manejar y monitorear los dispositivos de frontera IoT.
+El servicio en la nube permite lo siguiente:
+
+* Crear y configurar la carga de trabajo que será corrida en un dispositivo específico.
+* Enviar una carga de trabajo a un conjunto de dispositivos.
+* Monitorear las cargas de trabajo que están corriendo en los dispositivos de campo.
+
+
+       
   
