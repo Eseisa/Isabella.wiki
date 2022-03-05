@@ -10,6 +10,6 @@ La transmisión y recepción de la información entre los sensores y el Módulo 
 
 El desarrollo del Sistema de Supervisión en la Nube se muestra en [[ D15_Nube | D15_Nube ]].
 
-El conocimiento y los procedimientos que se utilizarán para la construcción física de los prototipos se explica en [[ D16_Costrucción | D15_Construcción ]]. 
+El conocimiento y los procedimientos que se utilizarán para la construcción física de los prototipos se explica en [[ D16_Costrucción | D16_Construcción ]]. 
   
 ***
