@@ -9,5 +9,7 @@ Para recibir y procesar la información de los sensores se requiere contar con u
 La transmisión y recepción de la información entre los sensores y el Módulo Inteligente, así como la comunicación de este con el Sistema de Supervisión en la Nube se realizará con diferentes tipos de Módulos de Comunicación, los cuales se relacionan en [[ D14_Comunicación | D14_Comunicación ]].
 
 El desarrollo del Sistema de Supervisión en la Nube se muestra en [[ D15_Nube | D15_Nube ]].
+
+El conocimiento y los procedimientos que se utilizarán para la construcción física de los prototipos se explica en [[ D16_Costrucción | D15_Construcción ]]. 
   
 ***
