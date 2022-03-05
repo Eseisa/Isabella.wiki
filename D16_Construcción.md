@@ -14,7 +14,7 @@ El voltaje a medir (o digitalizar) es:
 
 El circuito realiza la compensación de temperatura.
 
-### Comunicación serial SPI
+### Comunicación serial SPI desde el MAX6675
 
 La comunicación serial se logra con tres pines: CS, SCK, SO. CS: Selector del chip, con nivel bajo. SCK: Entrada de reloj serial. SO: Salida serial de datos.
 El proceso de lectura es el siguiente:
@@ -30,3 +30,12 @@ El proceso de lectura es el siguiente:
 9. El bit D1 es bajo para proveer un identificador ID del dispositivo.
 10. El bit D0 es un bit de tres estados.
       
+Hay varios circuitos para Arduino, pero deseo realizar este ejercicio primero en BeagleBone o con ESP32. Leeré los libros de Steven Barret: "Bad to the Bone" y el de Derek Molloy: "Exploring BeagleBone".
+
+### Comunicación serial SPI desde el BeagleBone Black Wireless (BBBW)
+Los pines de SPI que se utilizarán son:
+
+1. SPI0 (El BBBW tiene dos SPI, 0 y 1. Solamente se usará por ahora el SPI0). El BBBW actúa como Maestro y el MAX6675 actúa como esclavo. Los pines son así: CS (P9_17); SO (P9_21); SCK (P9_22).
+
+2.   
+ 
