@@ -85,8 +85,12 @@ En la siguiente figura se observa la visión general del hardware y del software
 
 ![ADE9430_Hardware_Software](https://github.com/Eseisa/Isabella/blob/main/ADE9430_Hardware_Software.jpg)
 
+La biblioteca de calidad de energía está diseñada para funcionar con una gama de MCU y una variedad de cadenas de herramientas. Se debe consultar la sección de especificaciones para MCU, cadenas de herramientas y entornos operativos compatibles. La versión actual liberada se basa en las API CMSIS-DSP para la implementación de algoritmos DSP como FFT e IIR.
 
+### 1.3.3. Visión general de ejemplos de hardware del sistema
+El ejemplo proporcionado con la biblioteca de calidad de energía se ejecuta en las plataformas de evaluación del sistema ADE9430. La plataforma de evaluación consta de un STM32 NUCLEO-F413ZH conectado al ADE9430. Los ejemplos han sido diseñados para ejecutarse con la cadena de herramientas de Keil y los controladores CMSIS para este procesador proporcionados por Keil. En la figura siguiente se muestra la visión general de un ejemplo del hardware y software del sistema. 
 
+![ADE9430_Kit_Ejemplo](https://github.com/Eseisa/Isabella/blob/main/ADE9430_Kit_Ejemplo.jpg)
 
 
 
