@@ -27,7 +27,7 @@ Se asume que se tiene conocimiento de las especificaciones técnicas de los circ
 ### 1.2.3. Siglas y términos
 
 | Sigla       | Descripción |
-| :---        |    :----:   |
+| :---        |    :----   |
 | ADI      | Analog Devices, Inc.|
 | AFE    | Analog Front End. This terminology is used to refer ADI Power Quality Metering ICs such as ADE9430|
 | API  | Application Programming Interface |
