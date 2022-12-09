@@ -81,8 +81,7 @@ El ADE9430 es un dispositivo de monitoreo de energía multifásico totalmente in
 
 ### 1.3.2. Visión general del Software del Sistema
 La biblioteca de calidad de energía consta de una serie de archivos fuente, encabezados de descripción de API y archivos de configuración para que los clientes puedan trabajar con la AFE dentro de su propia aplicación. La biblioteca de calidad de energía se puede ver como una biblioteca de funciones que junto con el código del usuario relacionado con la metrología se ejecutan en la MCU. La biblioteca calcula los parámetros de calidad de energía según lo requerido por la norma IEC61000-4-30 Clase S.
-
-![ADE9430_Hardware_Software](https://github.com/Eseisa/Isabella/upload/main#:~:text=ADE9430_Hardware_Software.jpg)
+En la siguiente figura se observa la visión general del hardware y del software del ADE9430. 
 
 ![ADE9430_Hardware_Software](https://github.com/Eseisa/Isabella/blob/main/ADE9430_Hardware_Software.jpg)
 
