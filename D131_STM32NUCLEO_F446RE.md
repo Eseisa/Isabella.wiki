@@ -42,7 +42,19 @@ Se asume que se tiene conocimiento de las especificaciones técnicas de los circ
 | **PCT** | Percentage. |
 | **V** | Voltage. |
 
+### 1.2.4. Convenciones
+A través de este documento, nos referiremos a tres importantes localizaciones de la instalación:
 
+* La localización de la instalación de la **Librería de Power Quality**.
+* La raiz de la instalación de la cadena de herramientas de **IAR**.
+* La raiz de la instalación de la cadena de herramientas de **Keil**.
+
+Cada uno de estos paquetes se pueden instalar en varios lugares, dependiendo del tipo de producto instalado y serán referidos como:
+
+* **<PQLIB_root>**. Cuando se instala el archivo .pack, la localización de la instalación es específico de la cadena de herramientas. Por ejemplo, en la cadena de herramientas de Keil los contenidos del archivo pack son extraídos dentro del árbol de instalación de la cedena de herramientas, en el folder **<Keil_root>\ARM\Pack\AnalogDevices\ASW-PQ-CLS**.
+* **<EWARM_root>**. El instalador del IAR Embedded Workbench for ARM coloca el producto en la localización C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.5, para la respectiva versión, pero la localización puede variar dependiendo de las preferencias del usuario.
+* **<Keil_root>**. El instalador por defecto coloca el producto en la localización C:\Keil_v5, pero la localización puede variar dependiendo de las preferencias del usuario.
+      
 
 
 
