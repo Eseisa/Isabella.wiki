@@ -13,7 +13,7 @@ La guía del usuario es un documento PDF de 35 páginas.
 
 ## 1.2. Introducción
 ### 1.2.1. Propósito
-ADSW-PQ-CLS Power Quality Library es un software licenciado que trabaja en conjunción con ADI AFE para cumplir con la norma IEC61000-4-30, de "Requerminetos de Calidad de Potencia". La librería de calidad de potencia comprende un conjunto simple de APIs que permite que un proveeddor de soluciones de medida de energía, cumpla de manera rápida y facil los requerimientos de la norma IEC61000-4-30, Clase S.
+ADSW-PQ-CLS Power Quality Library es un software licenciado que trabaja en conjunción con ADI AFE para cumplir con la norma IEC61000-4-30, de "Requerminetos de Calidad de Potencia". La librería de calidad de potencia comprende un conjunto simple de APIs que permite que un proveedor de soluciones de medida de energía, cumpla de manera rápida y facil los requerimientos de la norma IEC61000-4-30, Clase S.
 
 ### 1.2.2. Alcance de esta guía.
 Este documento:
@@ -24,7 +24,12 @@ Este documento:
 
 Se asume que se tiene conocimiento de las especificaciones técnicas de los circuitos integrados de medida de la serie ADE9xxx.
 
- 
+### 1.2.3. Siglas y términos
+
+| Syntax      | Description | Test Text     |
+| :---        |    :----:   |          ---: |
+| Header      | Title       | Here's this   |
+| Paragraph   | Text        | And more      |
 
 
 
