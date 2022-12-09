@@ -84,6 +84,8 @@ La biblioteca de calidad de energía consta de una serie de archivos fuente, enc
 
 ![ADE9430_Hardware_Software](https://github.com/Eseisa/Isabella/upload/main#:~:text=ADE9430_Hardware_Software.jpg)
 
+![ADE9430_Hardware_Software.jpg](https://github.com/Eseisa/Isabella/upload/main#:~:text=ADE9430_Hardware_Software.jpg)
+
 
 
 
