@@ -26,10 +26,23 @@ Se asume que se tiene conocimiento de las especificaciones técnicas de los circ
 
 ### 1.2.3. Siglas y términos
 
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+| Sigla       | Descripción |
+| :---        |    :----:   |
+| ADI      | Analog Devices, Inc.|
+| AFE    | Analog Front End. This terminology is used to refer ADI Power Quality Metering ICs such as ADE9430|
+| API  | Application Programming Interface |
+| ARM  | Advanced RISC Microcontroller |
+|
+
+
+RVC Rapid Voltage Change
+I Current
+INTRP Interruptions
+ISR Interrupt Service Routines
+CMSIS Cortex Microcontroller Software Interface Standard
+Cortex A series of ARM Microcontroller core designs
+HRM Hardware Reference Manual
+PCT Percentage
 
 
 
