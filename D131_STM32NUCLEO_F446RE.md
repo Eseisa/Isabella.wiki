@@ -55,9 +55,34 @@ Cada uno de estos paquetes se pueden instalar en varios lugares, dependiendo del
 * **<EWARM_root>**. El instalador del IAR Embedded Workbench for ARM coloca el producto en la localización C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.5, para la respectiva versión, pero la localización puede variar dependiendo de las preferencias del usuario.
 * **<Keil_root>**. El instalador por defecto coloca el producto en la localización C:\Keil_v5, pero la localización puede variar dependiendo de las preferencias del usuario.
       
+### 1.2.5. Referencias
 
+1. Analog Devices: <PQLIB_root>\documentation
+* ADSW-PQ-CLS.x.y.z_ReleaseNotes.pdf (where x.y.z is the product version)
+* ADSW-PQ-CLS.x.y.z_UsersGuide.pdf (where x.y.z is the product version)
+* <PQLIB_root>\documentation\pqlib_api_documentation.html. API Reference Manual (hyper linked)
+2. IAR: <EWARM_root>\arm\doc (http://www.iar.com)
+* IAR Embedded Workbench® for ARM
+* IDE Project Management and Building Guide for ARM
+* C/C++ Compiler Development Guide for ARM
+* C-Spy Debugging Guide for ARM
+3. Keil: <Keil_root>\ARM\Hlp (http://www.keil.com)
+* Keil MDK for Cortex-M micro controller
+* Release notes
+4. ARM CMSIS pack (www.keil.com/cmsis/pack)
 
+### 1.2.6. Información adicional.
+Para más información visite www.analog.com.
 
+## 1.3. Visión general del producto
+
+### 1.3.1. Visión general del AFE ADI Power Quality Monitoring
+El ADE9430 es un dispositivo de monitoreo de energía multifásico totalmente integrado y de alta precisión con tecnología avanzada, características de monitoreo de calidad de energía basadas en estándares. Tradicionalmente, se esperaba que los usuarios tomaran las medidas básicas desde el AFE e hicieran el procesamiento restante en la MCU para cumplir con los estándares de calidad de energía como IEC61000-4-30. Sin embargo, esto exige un conocimiento profundo de los estándares y características de AFE. ADI Power Quality Library es una pieza de software que está diseñada para ejecutarse en una MCU junto con el código del usuario para calcular los resultados de calidad de energía basados ​​en los estándares.
+
+### 1.3.2. Visión general del Software del Sistema
+La biblioteca de calidad de energía consta de una serie de archivos fuente, encabezados de descripción de API y archivos de configuración para que los clientes puedan trabajar con la AFE dentro de su propia aplicación. La biblioteca de calidad de energía se puede ver como una biblioteca de funciones que junto con el código del usuario relacionado con la metrología se ejecutan en la MCU. La biblioteca calcula los parámetros de calidad de energía según lo requerido por la norma IEC61000-4-30 Clase S.
+
+![ADE9430_Hardware_Software]("H:\Mi unidad\02_DesarrolloEsei\Micros\MedicionEnergia\AnalogDevices\ADE9430\ADE9430_Hardware_Software.jpg")
 
 
 
