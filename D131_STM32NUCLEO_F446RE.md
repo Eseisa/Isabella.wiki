@@ -92,8 +92,15 @@ El ejemplo proporcionado con la biblioteca de calidad de energía se ejecuta en 
 
 ![ADE9430_Kit_Ejemplo](https://github.com/Eseisa/Isabella/blob/main/ADE9430_Kit_Ejemplo.jpg)
 
+### 1.3.4. Estructura del directorio
+Los archivos de soporte de la cadena de herramientas de Keil se colocan en la carpeta de instalación de Keil (por ejemplo, C:\Keil_v5\ARM\Pack\AnalogDevices\ADSW-PQ-CLS).
+La siguiente lista detalla el contenido de cada directorio en la instalación. <PQLIB_root> se refiere al directorio C:\Keil_v5\ARM\PACK\AnalogDevices\ADSW-PQ-CLS\<versión> que contiene el contenido de la distribución Power Quality Library CMSIS-Pack.
 
-
+* <PQLIB_root>/documentation: This directory contains complete HTML documentation for all the Power Quality Library API, as well as the Release Notes.
+* <PQLIB_root>/examples: This directory contains example projects.
+* <PQLIB_root>/include: This directory contains the Power Quality Library include files and AFE register description header files.
+* <PQLIB_root>/lib: This directory contains the Power Quality Library source files for production version or the library in object form for evaluation version.
+* <PQLIB_root>/license: This directory contains the software license agreement.
 
 
 
